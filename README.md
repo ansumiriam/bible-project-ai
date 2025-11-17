@@ -1,1 +1,2 @@
-# bible-project-ai
+# bibleProject
+Bible Project 
